@@ -1,0 +1,105 @@
+<!doctype html><meta charset=utf-8><meta name="google-adsense-account" content="ca-pub-3986772592232720"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Crownfall • Battle Chess</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CK3MD9W01P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { window.dataLayer.push(arguments); }
+  gtag('js', new Date());
+  gtag('config', 'G-CK3MD9W01P', { allow_google_signals: false, allow_ad_personalization_signals: false });
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2310192b'/%3E%3Cpath d='M4 9l7 5 5-9 5 9 7-5-4 13H8zm4 15h16v2H8z' fill='%23f1c978'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#faf1db;background:radial-gradient(ellipse at 34% 48%,#354765,#111a30 50%,#080d19 82%);font:15px system-ui}header,nav,footer{display:flex;align-items:center;justify-content:space-between}header{padding:0 5%;height:78px;border-bottom:1px solid #ffffff19;background:#090f1dbb}b,h1,h2{font-family:Georgia;font-weight:normal}b{font-size:22px;letter-spacing:4px}i{font-style:normal;color:#f3ca7f;font-size:30px;vertical-align:middle}button,input{cursor:pointer}button{background:#172237;border:1px solid #ffffff21;color:inherit;font:inherit;border-radius:8px;padding:12px 17px}button:hover{border-color:#dfb875;background:#26354c}main{display:grid;grid-template-columns:1fr min(380px,34vw);padding:0 5% 0 1%;align-items:center;min-height:calc(100svh - 78px)}section{height:calc(100svh - 80px);position:relative;min-height:510px}canvas{width:100%;height:100%;touch-action:none}footer{position:absolute;bottom:3%;left:12%;right:12%;color:#bac6dc;font-size:13px}aside,dialog{background:#10192bea;border:1px solid #d2b68644;padding:30px;border-radius:16px;box-shadow:0 22px 65px #0005;color:inherit}small{color:#eac17a;letter-spacing:3px;font-size:11px;font-weight:bold}h1{font-size:38px;margin:10px 0 22px}aside button{width:100%;display:flex;align-items:center;gap:16px;text-align:left;margin:10px 0;font-weight:600}span{display:block;font-size:12px;font-weight:400;color:#acb9cf;margin-top:4px}aside button.primary{background:linear-gradient(110deg,#ffe1a1,#dba75c);color:#281d12}aside button.primary span,aside button.primary i{color:#624525}hr{border:0;border-top:1px solid #ffffff20;margin:22px 0}nav{text-align:center;font-size:20px}dialog{width:min(94%,540px)}dialog::backdrop{background:#030814bf}table{width:100%;text-align:left;margin:20px 0;font-size:13px}td{padding:7px 0}#skip{position:absolute;bottom:12%;left:44%}
+@media(max-width:800px){main{display:block;padding:0 4% 24px}section{height:49svh;min-height:310px}header{height:60px}b{font-size:15px;letter-spacing:2px}header button{font-size:12px;padding:9px}aside{padding:18px}h1{font-size:28px;margin:6px 0}footer{bottom:0}aside button{padding:8px 15px}}
+select{background:#172237;color:#ffe0a0;padding:10px;border:1px solid #ffffff30;border-radius:6px;font:inherit;width:100%;margin:6px 0 14px}#preview{position:absolute;top:3%;left:5%}@media(max-width:800px){header b{font-size:12px;letter-spacing:0}header button{padding:6px}#preview{top:0;left:0;font-size:12px;padding:6px}}
+.identity,.levels{display:flex;align-items:center;gap:10px}
+.identity{border-bottom:1px solid #ffffff20;padding-bottom:13px}
+.identity i{border-radius:50%;background:#302b29;border:1px solid #826743;padding:2px 9px}
+.identity button{width:auto;margin:0 0 0 auto;padding:7px 12px;font-size:13px}
+.levels{gap:4px;background:#080f1e;padding:4px;border-radius:9px}
+.levels button,#history{margin:0;justify-content:center;padding:7px;background:transparent;border-color:transparent;font-size:13px;color:#bfcbdf}
+.levels button[aria-pressed=true]{background:#30394a;color:#ffdb94}
+#history,.mine{color:#f6ca77;background:#f8c4610d}
+details{padding:14px 0;border-bottom:1px solid #ffffff20}summary{cursor:pointer}
+form input{background:#080f1e;padding:12px;color:white;font:inherit;width:100%;border:1px solid #64728b;border-radius:6px}
+aside{padding:22px}aside h1{font-size:32px;margin:14px 0}aside hr{margin:13px 0}
+@media(min-width:801px) and (max-height:760px){aside button{padding:7px 12px}aside{padding:16px}aside h1{margin:8px 0}section{height:calc(100svh - 80px)}}
+
+#history,#settings{display:inline-block;width:50%;text-align:center;font-size:13px;margin:0;padding:8px 0;background:#ffffff08;color:#ffdb94}
+.scores{display:flex;gap:8px;margin-top:16px}
+.scores>div{width:50%;padding:10px;background:#080f1e;border:1px solid #ffffff18;border-radius:9px}
+.scores .active{border-color:#d5a354}
+.scores strong{display:block;font:26px monospace;margin:4px 0}
+.pieces{color:#ffda93;font-size:17px;overflow-wrap:anywhere}
+.urgent{color:#ff846f}
+.confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.confetti div{position:absolute;top:48%;left:50%;background:#ffda74;width:7px;height:13px}
+.confetti div:nth-child(odd){background:#e73d57}
+button:disabled{opacity:.65;cursor:default}
+section:before,section:after{pointer-events:none;position:absolute;left:0;width:100%;text-align:center}
+.title section:before{content:'CROWNFALL';top:6%;font:clamp(28px,5vw,86px) Georgia;letter-spacing:.1em;color:#ffe1a3;text-shadow:0 3px 18px #000;z-index:1}
+.title section:after{content:'◆　 B A T T L E　 C H E S S　 ◆';top:calc(6% + clamp(34px,6vw,100px));font:12px Georgia;color:#ffdfa3;letter-spacing:.25em;text-shadow:0 1px 4px black}
+.title footer{display:none}
+.title #preview{top:auto;bottom:5%;left:50%;transform:translateX(-50%);border-color:#cda45e;background:#101727eb;color:#ffde9b;white-space:nowrap}
+.title canvas{mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent),linear-gradient(transparent,#000 22%,#000 85%,transparent);mask-composite:intersect}
+@media(max-width:650px){header{padding:0 2%}header button{font-size:11px;padding:6px 4px}header b{font-size:0}header b i{font-size:26px}.title section:after{font-size:9px}.title #preview{bottom:1%}}
+
+body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+button,select{touch-action:manipulation}
+canvas{display:block;user-select:none;-webkit-touch-callout:none}
+header>div{display:flex;gap:4px;align-items:center}
+#fullscreen{font-size:21px;padding:8px 12px}
+.focus header{height:0;border:0}.focus header b,.focus header button:not(#fullscreen){display:none}
+.focus #fullscreen{position:fixed;right:8px;top:max(6px,env(safe-area-inset-top));z-index:4}
+.focus section{height:100dvh}
+@media(pointer:coarse),(max-width:800px){
+ header button,#fullscreen{min-height:40px;padding:6px 8px}
+ aside button,.levels button,#settings,#history,.identity button,select{min-height:42px}
+ footer{left:4%;right:4%;bottom:0;background:#090f1dce;border-radius:8px;padding-left:8px}
+ footer input{width:24vw;max-width:128px;vertical-align:middle}
+ footer button{padding:9px;font-size:13px}
+ #skip{left:50%;transform:translateX(-50%);bottom:15%;white-space:nowrap}
+ dialog{padding:16px;max-height:88dvh}
+ input,select{font-size:16px}
+}
+@media(max-width:800px) and (orientation:portrait){
+ main{padding:0 2% 20px}
+ section,.focus section{min-height:0;height:min(110vw,53dvh)}
+ .title section,.title.focus section{height:min(85vw,40dvh)}
+ aside{padding:13px}
+ aside h1{font-size:25px;margin:8px 0}
+ aside button{margin:6px 0}
+ .scores>div{padding:7px}
+ .scores strong{float:right;font-size:20px;margin:0}
+ .pieces{font-size:15px}
+ .title section:before{top:2%}
+ .title section:after{top:14%}
+ .title #preview{bottom:0}
+}
+@media(max-width:390px){header b{display:none}header>div{width:100%;justify-content:space-between}header button{font-size:11px;padding:4px}}
+@media(orientation:landscape) and (max-height:580px){
+ header{height:48px;padding:0 2%}header b{font-size:13px;letter-spacing:1px}
+ header button,#fullscreen{font-size:12px;padding:5px 8px;min-height:35px}
+ main{display:grid;grid-template-columns:1fr 39%;min-height:0;padding:0 1%;gap:6px}
+ section,aside{height:calc(100dvh - 48px - env(safe-area-inset-top) - env(safe-area-inset-bottom));min-height:0}
+ aside{overflow:auto;padding:10px;font-size:13px}
+ aside h1{font-size:22px;margin:6px 0}
+ aside button,.levels button,#history,#settings{padding:5px 7px;margin:4px 0;min-height:36px}
+ aside button i{font-size:21px}
+ .identity{padding-bottom:4px}
+ .title section:before{font-size:27px;top:1%}
+ .title section:after{top:13%;font-size:9px}
+ .title #preview{bottom:0;padding:6px}
+ footer{left:2%;right:2%;bottom:0}
+ footer button{padding:6px}
+ #skip{bottom:18%}
+}
+#loading{position:fixed;inset:0;display:grid;place-content:center;text-align:center;background:radial-gradient(ellipse,#21334f,#080d19);z-index:20;padding:20px}
+#loading i{font-size:58px}#loading h1{letter-spacing:.15em;color:#ffdc96;font-size:clamp(22px,6vw,46px)}#loading p{color:#bdcce1}
+#loading progress{width:100%;accent-color:#efbd67}
+</style><link rel="stylesheet" href="./style.css">
+<div id="loading" role="status"><i>♛</i><h1>CROWNFALL</h1><progress aria-label="Loading"></progress><p>Opening the castle…</p><button hidden>Retry</button></div>
+<header><b><i>♛</i> CROWNFALL</b><div><button id=music>♫ Music off</button> <button id=sound>Sound on</button> <button id=ranks>♜　Leaderboard</button> <button hidden id=fullscreen aria-label="Fullscreen">⛶</button></div></header>
+<main><section><canvas></canvas><output hidden id="pieceInfo"></output><button id=preview>⚔ Preview duels</button><button hidden id=skip>Skip duel</button><footer><label>Rotate　<input type=range min=-180 max=180 value=0 id=angle></label><button id=reset>Reset view</button></footer></section><aside></aside></main>
+<dialog id=modal></dialog><script src="./ads-config.js"></script><script src="./ads.js"></script><script src="./boot.js"></script>
+
+<link rel="stylesheet" href="./support.css?v=qr-crown-5"><script src="./support.js?v=qr-crown-5"></script>
