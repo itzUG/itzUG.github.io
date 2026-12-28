@@ -25,10 +25,13 @@ jobs:
       - uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Unpack the public game build
+      - name: Stage the committed game files
         run: |
           mkdir _site
-          unzip -q site.zip -d _site
+          git archive HEAD -- . ':(exclude).github' ':(exclude)README.md' ':(exclude)site.zip' | tar -xf - -C _site
+          test -s _site/index.html
+          test -s _site/play.js
+          test -s _site/style.css
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
