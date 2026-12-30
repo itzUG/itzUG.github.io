@@ -350,3 +350,25 @@ header .audio button{color:#c3d4ea}
  .title aside button[data-mode]{min-height:32px}
  .playing #turn small{display:block;letter-spacing:0;font-size:8px}
 }
+
+#onlinePlay{background:linear-gradient(105deg,#153957,#172b47);border-color:#6fcaff60}
+#onlinePlay i{color:#94e7ff}
+#onlinePlay:after{content:'›';margin-left:auto;font-size:21px}
+#onlinePlay:hover{border-color:var(--ice)}
+#searchMatch{width:min(92vw,364px);text-align:center;padding:26px 18px;border-color:#8ee7ff52}
+#searchMatch::backdrop{background:#040917bb;backdrop-filter:blur(4px)}
+#searchMatch h2{font-size:26px;margin:10px 0 18px}
+#searchMatch .countdown{border-radius:50%;display:grid;place-items:center;width:86px;height:86px;margin:auto;background:conic-gradient(var(--ice) var(--left,360deg),#253750 0)}
+#searchMatch strong{display:grid;place-items:center;background:#0c182c;border-radius:50%;width:80px;height:80px;font:30px Georgia;color:#ebfaff}
+#searchMatch p{font-size:14px;margin:16px 0 6px}
+#searchMatch .nextBot{font-size:13px;color:#bfd2eb}
+#searchMatch button{margin-top:20px;padding:10px 26px;font-size:14px}
+#botNotice{font-size:12px;color:var(--ice)}
+@media(orientation:landscape) and (max-height:520px){
+ #onlinePlay span{display:none}
+ #searchMatch{padding:12px}
+ #searchMatch h2,#searchMatch p,#searchMatch button{margin:6px 0}
+ #searchMatch h2{font-size:21px}
+ .title main aside #onlinePlay{padding:4px 7px;min-height:32px}
+ .playing #turn small{display:block}
+}
