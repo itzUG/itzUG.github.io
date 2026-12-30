@@ -98,7 +98,7 @@ header>div{display:flex;gap:4px;align-items:center}
 #loading progress{width:100%;accent-color:#efbd67}
 </style><link rel="stylesheet" href="./style.css">
 <div id="loading" role="status"><i>♛</i><h1>CROWNFALL</h1><progress aria-label="Loading"></progress><p>Opening the castle…</p><button hidden>Retry</button></div>
-<header><b><i>♛</i> CROWNFALL</b><div><button id=music>♫ Music off</button> <button id=sound>Sound on</button> <button id=ranks>♜　Leaderboard</button> <button hidden id=fullscreen aria-label="Fullscreen">⛶</button></div></header>
+<header><b><svg viewBox="0 0 34 30" aria-hidden="true"><path fill="currentColor" d="M2 7l8 6 7-11 7 11 8-6-4 15H6ZM6 24h22v3H6Z"/><path fill="#1a263e" d="M14 15l3-5 3 5-3 4Z"/></svg> CROWNFALL</b><div id="turn" role="status"></div><div class="audio"><button id=music>♫ Music off</button> <button id=sound>Sound on</button> <button id=ranks>♜　Leaderboard</button> <button hidden id=fullscreen aria-label="Fullscreen">⛶</button></div></header>
 <main><section><canvas></canvas><output hidden id="pieceInfo"></output><button id=preview>⚔ Preview duels</button><button hidden id=skip>Skip duel</button><footer><label>Rotate　<input type=range min=-180 max=180 value=0 id=angle></label><button id=reset>Reset view</button></footer></section><aside></aside></main>
 <dialog id=modal></dialog><script src="./ads-config.js"></script><script src="./ads.js"></script><script src="./boot.js"></script>
 
