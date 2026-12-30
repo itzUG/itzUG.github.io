@@ -1,5 +1,3 @@
-window.CROWN_PORTAL=true;window.CROWN_SOCKET="";window.CROWN_OFFLINE=true;
-// The upload build sets CROWN_PORTAL and optionally CROWN_SOCKET.
 const loading=document.getElementById('loading')
 const statusLine=loading.querySelector('p')
 const retry=loading.querySelector('button')
@@ -38,7 +36,7 @@ window.crownReady=()=>{
 }
 window.addEventListener('pagehide',()=>window.crownPlay(false))
 async function boot(){
- if(window.CROWN_PORTAL&&!window.CROWN_OFFLINE){
+ if(window.CROWN_PORTAL){
  try{
  await Promise.race([
  (async()=>{

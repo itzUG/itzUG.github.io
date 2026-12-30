@@ -329,3 +329,24 @@ header .audio button{color:#c3d4ea}
 .focus .playing{--head:0px}
 .focus .playing #turn{display:none}
 @media(prefers-reduced-motion:reduce){button{transition:none}}
+
+/* Practice */
+.botPicker{margin:8px 0 12px}
+.botPicker label{display:flex;align-items:center;justify-content:space-between;font-size:12px;color:#cddef0}
+.botPicker strong{font-variant-numeric:tabular-nums;color:var(--ice)}
+.strength{display:flex;gap:3px;margin:3px 0 6px}
+.strength b{height:4px;flex:1;border-radius:2px;background:#344463}
+.strength b.lit{background:var(--ice)}
+.botPicker span{font-size:12px;color:#b6c9de}
+#botLevel{margin:4px 0;min-height:40px;color:var(--ice);font-size:14px}
+@media(max-height:580px){
+ .botPicker{margin:3px 0}
+ .botPicker label,.botPicker span{display:none}
+ .strength{margin:1px 0 4px}
+}
+@media(max-width:550px){.title header b{font-size:0}.title header .audio button{padding:4px;font-size:11px}}
+@media(orientation:landscape) and (max-height:520px){
+ #botLevel{min-height:33px;padding:4px;margin:2px 0;font-size:11px}
+ .title aside button[data-mode]{min-height:32px}
+ .playing #turn small{display:block;letter-spacing:0;font-size:8px}
+}
