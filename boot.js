@@ -46,6 +46,7 @@ async function boot(){
  new Promise((_,reject)=>setTimeout(()=>reject(new Error('SDK timeout')),8000))
  ])
  sdk=window.CrazyGames.SDK
+ window.crownSDK=sdk
  report('loadingStart')
  audioSettings(sdk.game.settings)
  sdk.game.addSettingsChangeListener(audioSettings)

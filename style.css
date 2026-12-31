@@ -352,9 +352,12 @@ header .audio button{color:#c3d4ea}
 }
 
 #onlinePlay{background:linear-gradient(105deg,#153957,#172b47);border-color:#6fcaff60}
-#onlinePlay i{color:#94e7ff}
-#onlinePlay:after{content:'›';margin-left:auto;font-size:21px}
-#onlinePlay:hover{border-color:var(--ice)}
+.onlineModes{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.title aside .onlineModes button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;padding:9px 2px;margin:0;font-size:14px}
+.onlineModes button span{font-size:11px;margin:0;font-weight:400}
+#friendPlay{color:#dfd2ff;background:linear-gradient(110deg,#332958,#222045);border-color:#ab95ee70}
+#onlinePlay:hover,#friendPlay:hover{border-color:var(--ice)}
+.playing .player .faction.onlineName{display:block;max-width:44%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:clamp(10px,1vw,13px)}
 #searchMatch{width:min(92vw,364px);text-align:center;padding:26px 18px;border-color:#8ee7ff52}
 #searchMatch::backdrop{background:#040917bb;backdrop-filter:blur(4px)}
 #searchMatch h2{font-size:26px;margin:10px 0 18px}
@@ -363,12 +366,16 @@ header .audio button{color:#c3d4ea}
 #searchMatch p{font-size:14px;margin:16px 0 6px}
 #searchMatch .nextBot{font-size:13px;color:#bfd2eb}
 #searchMatch button{margin-top:20px;padding:10px 26px;font-size:14px}
+#shareRoom:not([hidden]){display:flex;gap:6px}
+#shareRoom input{min-width:0;flex:1;background:#081022;color:#c1defc;border:1px solid #365775;border-radius:8px;padding:8px;font:13px system-ui}
+#shareRoom button{margin:0;background:var(--ice);color:#08152a;padding:10px 14px;font-weight:700}
+#searchMatch .nextBot{line-height:1.5}
 #botNotice{font-size:12px;color:var(--ice)}
 @media(orientation:landscape) and (max-height:520px){
- #onlinePlay span{display:none}
+ .onlineModes button span{display:none}
+ .title aside .onlineModes button{font-size:11px;padding:4px 1px;min-height:32px}
  #searchMatch{padding:12px}
  #searchMatch h2,#searchMatch p,#searchMatch button{margin:6px 0}
  #searchMatch h2{font-size:21px}
- .title main aside #onlinePlay{padding:4px 7px;min-height:32px}
  .playing #turn small{display:block}
 }
