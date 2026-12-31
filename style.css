@@ -351,6 +351,70 @@ header .audio button{color:#c3d4ea}
  .playing #turn small{display:block;letter-spacing:0;font-size:8px}
 }
 
+/* Compact match controls and the end-of-game crest. */
+.playing .matchActions{gap:5px;container-type:inline-size}
+.playing main aside .matchActions button{flex:1 1 auto;width:auto;gap:5px;white-space:nowrap}
+.playing main aside .matchActions [data-mode]{flex:0 0 34px}
+.playing .matchActions #resign,.matchActions #resign svg{color:#ffb4b6}
+.playing .matchActions #resign:hover{background:#572538;border-color:#ff8f99}
+.playing .matchActions #drawOffer.incoming{color:#081628;background:#a0e7ff}
+.playing .matchActions #drawOffer.incoming svg{color:inherit}
+.matchActions button:disabled,#verdict button:disabled{opacity:.64;cursor:default}
+@container (max-width:285px){
+ .matchActions #moveLog em{display:none}
+ .playing main aside .matchActions #moveLog{flex:0 0 32px}
+}
+@container (max-width:235px){
+ #drawOffer svg,#resign svg{display:none}
+ .playing main aside .matchActions button{padding-inline:2px;font-size:11px}
+ .playing main aside .matchActions #moveLog,.playing main aside .matchActions [data-mode]{flex-basis:28px;min-width:28px}
+}
+#matchToast:not(:empty){position:fixed;z-index:15;bottom:14%;left:50%;transform:translateX(-50%);border-radius:10px;padding:10px 16px;background:#0c192dee;border:1px solid #a3d9ff66;font-size:14px;text-align:center;pointer-events:none}
+#verdict{--tint:#ffda8d;--shade:#b47638;--glow:#d8953633;color:#f4f6ff;width:min(92vw,400px);max-height:94dvh;overflow:auto;padding:22px 26px 16px;text-align:center;isolation:isolate;border:1px solid color-mix(in srgb,var(--tint) 57%,#101626);background:radial-gradient(ellipse at 50% 0,var(--glow),transparent 62%),linear-gradient(150deg,#172941,#0b1427 61%,#19182d);box-shadow:inset 0 1px 0 #fff2,0 18px 70px #010616aa}
+#verdict[data-tone=loss],#verdict[data-tone=resign]{--tint:#ffadb0;--shade:#bd516d;--glow:#eb556e30}
+#verdict[data-tone=draw]{--tint:#a7e5ff;--shade:#518ecf;--glow:#408cda40}
+#verdict::backdrop{background:#04091694;backdrop-filter:blur(3px)}
+#verdict .crest{display:block;margin:0 auto 8px;height:106px;color:var(--tint);filter:drop-shadow(0 2px 12px var(--glow))}
+#verdict small{color:var(--tint);letter-spacing:.27em;text-transform:uppercase;font-size:10px}
+#verdict small:before,#verdict small:after{content:"";display:inline-block;vertical-align:middle;width:38px;height:1px;background:currentColor;opacity:.55;margin:0 13px}
+#verdict h2{font:normal clamp(26px,6vw,33px)/1.15 Georgia,serif;margin:7px 0}
+#verdict small+h2{font-size:clamp(33px,8vw,44px)}
+#verdict p{margin:6px auto 20px;color:#c5d4e7;font:15px/1.45 system-ui;text-wrap:balance}
+.scoreLine,.verdictButtons{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:10px}
+.scoreLine{grid-template-columns:1fr auto 1fr;margin-bottom:18px;padding:12px 5px;border-block:1px solid #a0c9eb33;background:linear-gradient(90deg,transparent,#080f2188,transparent)}
+.scoreLine div{display:grid;justify-items:center;gap:4px;font-size:13px;color:#9fdefc}
+.scoreLine div:last-child{color:#d7b5ff}
+.scoreLine .man{width:35px;height:35px}
+.scoreLine .man.b{--face:#342757;--line:#d9c2ff}
+.scoreLine b{color:white;font:32px/1 Georgia,serif;letter-spacing:1px}
+.scoreLine i{font:24px Georgia;color:#91a6bd}
+#verdict button{padding:11px 6px;font-size:14px;min-height:42px;font-weight:600}
+#verdict button.decide{background:linear-gradient(115deg,#fff9,var(--tint)),var(--tint);color:#0d1a30;border-color:var(--tint)}
+#verdict button.decide:hover{filter:brightness(1.1)}
+#verdict button:focus-visible{outline:2px solid var(--tint);outline-offset:3px}
+#verdict #resultMenu{background:none;border:0;color:#bdd0eb;margin-top:5px;font-weight:400}
+#verdict #resultMenu:hover{text-decoration:underline;color:white}
+@media (prefers-reduced-motion:no-preference){
+ #verdict[open]{animation:revealCard .22s ease-out}
+ #verdict[open] .crest{animation:revealCrest .45s ease-out}
+ @keyframes revealCard{from{opacity:0;transform:translateY(9px)}}
+ @keyframes revealCrest{from{opacity:0;transform:scale(.83)}}
+}
+@media(max-height:530px){
+ #verdict{padding:10px 18px 5px;width:min(94vw,430px)}
+ #verdict .crest{height:56px;margin:0 auto}
+ #verdict small{display:none}
+ #verdict h2,#verdict small+h2{font-size:26px;margin:1px auto}
+ #verdict p{margin:4px auto 10px;font-size:13px}
+ #verdict .scoreLine{margin-bottom:9px;padding:7px 0}
+ #verdict .scoreLine div{display:flex;justify-content:center;font-size:12px}
+ #verdict .scoreLine b{font-size:23px}
+ #verdict .man{width:25px;height:25px}
+ #verdict button{padding:6px;min-height:36px;font-size:13px}
+ #verdict #resultMenu{margin:0}
+}
+@media(max-width:370px){#verdict{padding-inline:12px}.scoreLine{gap:3px}.scoreLine div{font-size:11px}}
+
 #onlinePlay{background:linear-gradient(105deg,#153957,#172b47);border-color:#6fcaff60}
 .onlineModes{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .title aside .onlineModes button{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;padding:9px 2px;margin:0;font-size:14px}
