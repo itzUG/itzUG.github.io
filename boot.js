@@ -23,6 +23,7 @@ function audioSettings(settings){
  window.portalMuted=!!settings?.muteAudio
  window.dispatchEvent(new Event('portalvolume'))
 }
+window.crownHappy=()=>report('happytime')
 window.crownPlay=active=>{
  if(playing===active)return
  playing=active
